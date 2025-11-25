@@ -1,0 +1,14 @@
+{
+    "users": [
+        {
+            "email": "sarthakrawat09@gmail.com",
+            "password": "$2b$12$ckLdAfuk7bcfFOjmGPx7Au1BabXJp/HwrwD5Mya30QwfZhDeOs/ne",
+            "name": "Sarthak",
+            "address1": "123",
+            "address2": "NA",
+            "city": "Adelaide",
+            "state": "SA",
+            "zip": "5006"
+        }
+    ]
+}
